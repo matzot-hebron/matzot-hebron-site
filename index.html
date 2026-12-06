@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>מצות חברון | סדנת אפיית מצות חווייתית – אצלכם או במאפייה בחברון</title>
   <meta name="description" content="אפיית מצות חווייתית למשפחות, קהילות, בתי ספר וישיבות: אנחנו מגיעים אליכם עם כל הציוד, או שאתם מגיעים למאפייה שלנו בחברון. ובנוסף – חידון שלטים אינטראקטיבי עד 150 משתתפים. תיאום מהיר בוואטסאפ.">
-  <meta name="theme-color" content="#16110d">
+  <meta name="theme-color" content="#06343d">
   <!-- חשוב: החליפו את הכתובת לדומיין האמיתי של האתר (מופיע גם ב-og:url, og:image ובסכמה למטה) -->
   <link rel="canonical" href="https://matzot-hebron.netlify.app/">
 
@@ -19,11 +19,11 @@
   <meta property="og:image" content="https://matzot-hebron.netlify.app/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="אפיית מצות בעבודת יד מול תנור בוער – מצות חברון">
+  <meta property="og:image:alt" content="הלוגו של מצות חברון – מצות מעיר האבות">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="images/favicon.svg">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,6 +39,8 @@
     "description": "אפיית מצות חווייתית למשפחות, קהילות, בתי ספר וישיבות – אצל הלקוח או במאפייה בחברון, וחידון שלטים אינטראקטיבי.",
     "url": "https://matzot-hebron.netlify.app/",
     "image": "https://matzot-hebron.netlify.app/images/og-image.jpg",
+    "logo": "https://matzot-hebron.netlify.app/images/logo.png",
+    "slogan": "מצות מעיר האבות",
     "telephone": "+972-50-000-0000",
     "address": {
       "@type": "PostalAddress",
@@ -77,7 +79,7 @@
 <header class="site-header" id="top">
   <div class="container header-inner">
     <a class="brand" href="#top" aria-label="מצות חברון – לראש העמוד">
-      <img src="images/favicon.svg" alt="" width="36" height="36">
+      <img src="images/logo-mark.png" alt="" width="44" height="44">
       <span class="brand-name">מצות חברון</span>
     </a>
     <nav class="main-nav" aria-label="ניווט ראשי">
@@ -102,13 +104,14 @@
   <section class="hero" aria-labelledby="hero-title">
     <!-- כדי להוסיף וידאו רקע: שימו קובץ ב-videos/hero.mp4 וכתבו data-video="videos/hero.mp4" -->
     <div class="hero-media" data-video="">
-      <img src="images/hero.jpg" alt="ידיים לשות בצק מצה על שולחן מקומח, ותנור בוער ברקע" width="1920" height="1080" fetchpriority="high">
+      <img src="images/hero.jpg" alt="ערימת מצות יד עגולות ושרופות-קצוות מהמאפייה" width="1600" height="1000" fetchpriority="high">
     </div>
     <div class="hero-shade" aria-hidden="true"></div>
     <div class="embers" aria-hidden="true"></div>
 
     <div class="container hero-content">
-      <p class="eyebrow eyebrow-light reveal-hero">מאפיית מצות · חברון</p>
+      <div class="hero-text">
+      <p class="eyebrow eyebrow-light reveal-hero">מצות מעיר האבות · חברון</p>
       <h1 id="hero-title" class="hero-title">
         <span class="line reveal-hero">קמח, מים ואש.</span>
         <span class="line reveal-hero">ומצה <em>שאפיתם בעצמכם.</em></span>
@@ -125,16 +128,9 @@
         </a>
         <a class="btn btn-lg btn-ghost-light" href="#products">לראות את החוויות</a>
       </div>
-    </div>
-
-    <div class="hero-seal" aria-hidden="true">
-      <svg viewBox="0 0 200 200" class="seal-ring">
-        <defs><path id="seal-path" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
-        <text direction="ltr"><textPath href="#seal-path" textLength="486" lengthAdjust="spacing">מים · קמח · אש · עבודת יד · מסורת · מים · קמח · אש · עבודת יד · מסורת ·</textPath></text>
-      </svg>
-      <div class="seal-core">
-        <span class="seal-num">18</span>
-        <span class="seal-label">דקות<br>מהמים לתנור</span>
+      </div>
+      <div class="hero-emblem">
+        <img src="images/logo-light.png" alt="הלוגו של מצות חברון – מצות מעיר האבות" width="720" height="650">
       </div>
     </div>
 
@@ -184,7 +180,7 @@
 
         <article class="product-card" data-reveal>
           <div class="product-media">
-            <img src="images/product-home-baking.jpg" alt="ציוד אפיית מצות מוצב באולם של קהילה, משתתפים מרדדים בצק סביב שולחן" width="1200" height="900" loading="lazy">
+            <img src="images/product-home-baking.jpg" alt="ילדים בכובעי רשת וסינרים מרדדים בצק מצה בפעילות אפייה" width="1000" height="750" loading="lazy">
             <span class="product-letter" aria-hidden="true">א</span>
             <span class="product-tag">אנחנו מגיעים אליכם</span>
           </div>
@@ -209,7 +205,7 @@
 
         <article class="product-card" data-reveal>
           <div class="product-media">
-            <img src="images/product-bakery-hebron.jpg" alt="המאפייה בחברון: תנור אבן בוער ומצות עגולות יוצאות מהאש" width="1200" height="900" loading="lazy">
+            <img src="images/product-bakery-hebron.jpg" alt="אופה מול התנור הבוער במאפייה של מצות חברון" width="820" height="615" loading="lazy">
             <span class="product-letter" aria-hidden="true">ב</span>
             <span class="product-tag">אתם מגיעים אלינו</span>
           </div>
@@ -234,7 +230,7 @@
 
         <article class="product-card" data-reveal>
           <div class="product-media">
-            <img src="images/product-signs-quiz.jpg" alt="קהל גדול מרים שלטי תשובות במהלך חידון אינטראקטיבי" width="1200" height="900" loading="lazy">
+            <img src="images/product-signs-quiz.jpg" alt="קהל משתתפים יושב באולם במהלך פעילות" width="1000" height="750" loading="lazy">
             <span class="product-letter" aria-hidden="true">ג</span>
             <span class="product-tag">עד 150 משתתפים</span>
           </div>
@@ -345,14 +341,14 @@
         <h2 id="gallery-title" class="section-title">ידיים, קמח ואש</h2>
       </header>
       <ul class="gallery-grid">
-        <li class="g-wide"><button class="g-item" type="button"><img src="images/gallery-01.jpg" alt="[למילוי: תיאור התמונה] – ילדים לשים בצק מצה" width="1200" height="900" loading="lazy"></button></li>
-        <li class="g-tall"><button class="g-item" type="button"><img src="images/gallery-02.jpg" alt="[למילוי: תיאור התמונה] – מצה נכנסת לתנור על מקל עץ" width="900" height="1200" loading="lazy"></button></li>
-        <li><button class="g-item" type="button"><img src="images/gallery-03.jpg" alt="[למילוי: תיאור התמונה] – ניקוב המצה בגלגלת" width="1200" height="900" loading="lazy"></button></li>
-        <li><button class="g-item" type="button"><img src="images/gallery-04.jpg" alt="[למילוי: תיאור התמונה] – קבוצה סביב שולחן האפייה" width="1200" height="1200" loading="lazy"></button></li>
-        <li class="g-tall"><button class="g-item" type="button"><img src="images/gallery-05.jpg" alt="[למילוי: תיאור התמונה] – להבות בתוך התנור" width="900" height="1200" loading="lazy"></button></li>
-        <li><button class="g-item" type="button"><img src="images/gallery-06.jpg" alt="[למילוי: תיאור התמונה] – מצות מוכנות על השולחן" width="1200" height="900" loading="lazy"></button></li>
-        <li class="g-wide"><button class="g-item" type="button"><img src="images/gallery-07.jpg" alt="[למילוי: תיאור התמונה] – חידון שלטים באולם מלא" width="1200" height="1200" loading="lazy"></button></li>
-        <li><button class="g-item" type="button"><img src="images/gallery-08.jpg" alt="[למילוי: תיאור התמונה] – מרדדים את הבצק" width="1200" height="900" loading="lazy"></button></li>
+        <li class="g-wide"><button class="g-item" type="button"><img src="images/gallery-01.jpg" alt="אופה מכניס מצה לתנור בערב, וקבוצה צופה מהצד" width="1120" height="630" loading="lazy"></button></li>
+        <li class="g-tall"><button class="g-item" type="button"><img src="images/gallery-02.jpg" alt="שני אופים ונער מחזיקים מצות טריות מול ערימת מצות" width="900" height="1200" loading="lazy"></button></li>
+        <li><button class="g-item" type="button"><img src="images/gallery-03.jpg" alt="ידיים רבות לשות יחד בצק בקערת נירוסטה" width="1024" height="768" loading="lazy"></button></li>
+        <li><button class="g-item" type="button"><img src="images/gallery-04.jpg" alt="ילד קטן בכובע רשת מחזיק מצה שאפה" width="900" height="1200" loading="lazy"></button></li>
+        <li class="g-tall"><button class="g-item" type="button"><img src="images/gallery-05.jpg" alt="אופה מחזיק מרדה ליד פתח המאפייה" width="630" height="1120" loading="lazy"></button></li>
+        <li><button class="g-item" type="button"><img src="images/gallery-06.jpg" alt="ערימת מצות יד עגולות על נייר אפייה" width="1200" height="900" loading="lazy"></button></li>
+        <li class="g-wide"><button class="g-item" type="button"><img src="images/gallery-07.jpg" alt="קציר חיטים בשדה – אב ובת אוספים שיבולים לשק" width="1200" height="800" loading="lazy"></button></li>
+        <li><button class="g-item" type="button"><img src="images/gallery-08.jpg" alt="העברת קמח דרך חלון המאפייה לקערת הלישה" width="900" height="1200" loading="lazy"></button></li>
       </ul>
       <p class="gallery-more" data-reveal>
         <a class="btn btn-ghost-light" href="https://www.instagram.com/matzot.hebron/" target="_blank" rel="noopener">
@@ -375,21 +371,21 @@
       <div class="video-row">
         <figure class="video-card" data-reveal>
           <button class="video-slot" type="button" data-video="" aria-label="ניגון סרטון המלצה 1">
-            <img src="images/testimonial-1-poster.jpg" alt="" width="720" height="1280" loading="lazy">
+            <img src="images/testimonial-1-poster.jpg" alt="" width="540" height="960" loading="lazy">
             <span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span>
           </button>
           <figcaption><span class="ph">[למילוי: שם / מוסד – סרטון 1]</span></figcaption>
         </figure>
         <figure class="video-card" data-reveal>
           <button class="video-slot" type="button" data-video="" aria-label="ניגון סרטון המלצה 2">
-            <img src="images/testimonial-2-poster.jpg" alt="" width="720" height="1280" loading="lazy">
+            <img src="images/testimonial-2-poster.jpg" alt="" width="540" height="960" loading="lazy">
             <span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span>
           </button>
           <figcaption><span class="ph">[למילוי: שם / מוסד – סרטון 2]</span></figcaption>
         </figure>
         <figure class="video-card" data-reveal>
           <button class="video-slot" type="button" data-video="" aria-label="ניגון סרטון המלצה 3">
-            <img src="images/testimonial-3-poster.jpg" alt="" width="720" height="1280" loading="lazy">
+            <img src="images/testimonial-3-poster.jpg" alt="" width="540" height="960" loading="lazy">
             <span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span>
           </button>
           <figcaption><span class="ph">[למילוי: שם / מוסד – סרטון 3]</span></figcaption>
@@ -469,6 +465,7 @@
   <section class="final-cta" id="contact" aria-labelledby="final-title">
     <div class="final-glow" aria-hidden="true"></div>
     <div class="container final-inner" data-reveal>
+      <img class="final-logo" src="images/logo-light.png" alt="מצות חברון – מצות מעיר האבות" width="720" height="650" loading="lazy">
       <p class="eyebrow eyebrow-light">התנור כבר מחכה</p>
       <h2 id="final-title" class="final-title">השנה, המצה על השולחן<br><em>תהיה מעשה ידיכם.</em></h2>
       <p class="final-sub">שלחו לנו הודעה – ונחזור אליכם עם כל הפרטים.</p>
@@ -490,7 +487,7 @@
 <footer class="site-footer">
   <div class="container footer-inner">
     <div class="footer-brand">
-      <img src="images/favicon.svg" alt="" width="40" height="40">
+      <img src="images/logo-mark.png" alt="" width="48" height="48">
       <div>
         <strong>מצות חברון</strong>
         <span>אפיית מצות חווייתית · <span class="ph">[למילוי: כתובת]</span></span>
